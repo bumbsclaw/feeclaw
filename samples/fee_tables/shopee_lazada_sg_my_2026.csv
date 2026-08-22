@@ -1,0 +1,11 @@
+marketplace,category,market,effective_from,effective_to,commission_pct,payment_fee_pct,shipping_subsidy_cap,voucher_seller_share_pct,campaign_commission_override_pct,promo_id,source,version
+shopee,electronics,SG,2026-01-01,,5.0,2.0,3.50,50,,,Shopee Fee Schedule v2026-01-01 §Electronics (Commission 5.0%, Payment 2.0%),2026-01-01
+shopee,fashion,SG,2026-01-01,,6.5,2.0,3.50,50,,,Shopee Fee Schedule v2026-01-01 §Fashion (Commission 6.5%),2026-01-01
+shopee,health_beauty,SG,2026-01-01,,5.5,2.0,3.50,50,,,Shopee Fee Schedule v2026-01-01 §Health & Beauty (Commission 5.5%),2026-01-01
+shopee,general,SG,2026-01-01,,6.0,2.0,3.50,50,,,Shopee Fee Schedule v2026-01-01 §General (Commission 6.0%),2026-01-01
+shopee,electronics,SG,2026-03-01,,5.0,2.0,3.50,50,3.0,3.3_MEGA,Shopee Fee Schedule v2026-03-01 §3.3 Mega Campaign — Electronics override 3.0%,2026-03-01
+shopee,fashion,SG,2026-03-01,,6.5,2.0,3.50,50,4.0,3.3_MEGA,Shopee Fee Schedule v2026-03-01 §3.3 Mega Campaign — Fashion override 4.0%,2026-03-01
+lazada,electronics,SG,2026-01-01,,5.0,2.0,4.00,50,,,Lazada Fee Schedule v2026-01-01 §Electronics (Commission 5.0%, Cap 4.00),2026-01-01
+lazada,general,SG,2026-01-01,,7.0,2.0,4.00,50,,,Lazada Fee Schedule v2026-01-01 §General (Commission 7.0%),2026-01-01
+shopee,electronics,MY,2026-01-01,,4.5,1.5,4.50,50,,,Shopee MY Fee Schedule v2026-01-01 §Electronics (Commission 4.5%),2026-01-01
+lazada,general,MY,2026-01-01,,6.0,1.5,4.00,50,,,Lazada MY Fee Schedule v2026-01-01 §General,2026-01-01

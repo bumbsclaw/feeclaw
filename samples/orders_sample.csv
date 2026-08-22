@@ -1,0 +1,12 @@
+order_id,marketplace,order_date,category,market,gmv,shipping_fee_actual,voucher_total,campaign_id,campaign_discount,quantity
+SP-10001,shopee,2026-03-03,electronics,SG,299.00,4.50,0,3.3_MEGA,25.00,1
+SP-10002,shopee,2026-03-04,fashion,SG,89.00,3.00,10.00,3.3_MEGA,8.00,2
+SP-10003,shopee,2026-02-15,electronics,SG,450.00,5.00,0,,0,1
+SP-10004,shopee,2026-03-08,health_beauty,SG,65.00,3.80,15.00,,0,1
+SP-10005,lazada,2026-03-06,general,SG,199.00,4.00,20.00,,0,1
+SP-10006,shopee,2026-03-07,general,SG,120.00,3.50,0,3.3_MEGA,10.00,1
+SP-10007,shopee,2026-03-08,electronics,SG,520.00,6.00,30.00,,0,1
+SP-10008,lazada,2026-02-28,electronics,SG,380.00,4.50,0,,0,1
+SP-10009,shopee,2026-03-09,fashion,SG,75.00,3.20,0,3.3_MEGA,6.00,1
+SP-10010,shopee,2026-03-13,electronics,SG,310.00,4.00,12.00,,0,1
+SP-10011,shopee,2026-01-10,electronics,SG,268.00,4.50,0,,0,1

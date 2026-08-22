@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "feeclaw"
+version = "0.1.0"
+description = "Shopee/Lazada settlement ledger auditor — per-order expected-vs-actual fee audit with versioned fee tables, deadline tracking, and portal-ready claim packs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "bumbsclaw" }]
+keywords = ["shopee", "lazada", "marketplace", "settlement", "audit", "fee-recovery", "singapore"]
+dependencies = [
+    "flask>=3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+feeclaw = "feeclaw.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/feeclaw"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

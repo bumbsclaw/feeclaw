@@ -6,7 +6,6 @@ venv/
 dist/
 build/
 out/
-demo_out/
 instance/
 .pytest_cache/
 .coverage

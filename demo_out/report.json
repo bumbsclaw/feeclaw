@@ -1,0 +1,430 @@
+{
+  "summary": {
+    "generated_at": "2026-04-05",
+    "orders_audited": 11,
+    "settlements_audited": 10,
+    "finding_count": 15,
+    "total_recoverable": "82.09",
+    "total_recoverable_cents": "82.09",
+    "by_leak_class": {
+      "campaign_credit_missing": 4,
+      "reimbursement_window_expiry": 1,
+      "commission_tier_miscalc": 4,
+      "shipping_subsidy_miscalc": 2,
+      "voucher_cost_share_error": 4
+    },
+    "by_urgency": {
+      "urgent": 5,
+      "soon": 3,
+      "ok": 7
+    },
+    "by_severity": {
+      "high": 2,
+      "medium": 13
+    }
+  },
+  "findings": [
+    {
+      "order_id": "SP-10001",
+      "marketplace": "shopee",
+      "leak_class": "campaign_credit_missing",
+      "label": "Campaign credit not applied \u2014 reimbursement not credited",
+      "expected": "25.00",
+      "actual": "0",
+      "variance": "25.00",
+      "severity": "high",
+      "deadline": "2026-04-05",
+      "days_until_deadline": 0,
+      "urgency": "urgent",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-03-01 \u00a73.3 Mega Campaign \u2014 Electronics override 3.0% v2026-03-01 \u00a7electronics (5.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "campaign_id": "3.3_MEGA",
+        "campaign_discount": "25.00"
+      },
+      "order_date": "2026-03-03",
+      "settlement_date": "2026-03-06"
+    },
+    {
+      "order_id": "SP-10006",
+      "marketplace": "shopee",
+      "leak_class": "campaign_credit_missing",
+      "label": "Campaign credit not applied \u2014 reimbursement not credited",
+      "expected": "10.00",
+      "actual": "0",
+      "variance": "10.00",
+      "severity": "high",
+      "deadline": "2026-04-09",
+      "days_until_deadline": 4,
+      "urgency": "urgent",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-01-01 \u00a7General (Commission 6.0%) v2026-01-01 \u00a7general (6.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "campaign_id": "3.3_MEGA",
+        "campaign_discount": "10.00"
+      },
+      "order_date": "2026-03-07",
+      "settlement_date": "2026-03-10"
+    },
+    {
+      "order_id": "SP-10002",
+      "marketplace": "shopee",
+      "leak_class": "campaign_credit_missing",
+      "label": "Campaign credit not applied \u2014 reimbursement not credited",
+      "expected": "8.00",
+      "actual": "0",
+      "variance": "8.00",
+      "severity": "medium",
+      "deadline": "2026-04-06",
+      "days_until_deadline": 1,
+      "urgency": "urgent",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-03-01 \u00a73.3 Mega Campaign \u2014 Fashion override 4.0% v2026-03-01 \u00a7fashion (6.5% comm, 2.0% pay-fee)",
+      "evidence": {
+        "campaign_id": "3.3_MEGA",
+        "campaign_discount": "8.00"
+      },
+      "order_date": "2026-03-04",
+      "settlement_date": "2026-03-07"
+    },
+    {
+      "order_id": "SP-10009",
+      "marketplace": "shopee",
+      "leak_class": "campaign_credit_missing",
+      "label": "Campaign credit not applied \u2014 reimbursement not credited",
+      "expected": "6.00",
+      "actual": "0",
+      "variance": "6.00",
+      "severity": "medium",
+      "deadline": "2026-04-11",
+      "days_until_deadline": 6,
+      "urgency": "urgent",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-03-01 \u00a73.3 Mega Campaign \u2014 Fashion override 4.0% v2026-03-01 \u00a7fashion (6.5% comm, 2.0% pay-fee)",
+      "evidence": {
+        "campaign_id": "3.3_MEGA",
+        "campaign_discount": "6.00"
+      },
+      "order_date": "2026-03-09",
+      "settlement_date": "2026-03-12"
+    },
+    {
+      "order_id": "SP-10011",
+      "marketplace": "shopee",
+      "leak_class": "reimbursement_window_expiry",
+      "label": "Order without settlement \u2014 reimbursement window closing",
+      "expected": "0",
+      "actual": "0",
+      "variance": "0",
+      "severity": "medium",
+      "deadline": "2026-04-10",
+      "days_until_deadline": 5,
+      "urgency": "urgent",
+      "fee_rule_cited": "Platform reimbursement policy \u2014 90-day filing window",
+      "evidence": {
+        "order_date": "2026-01-10",
+        "gmv": "268.00"
+      },
+      "order_date": "2026-01-10",
+      "settlement_date": null
+    },
+    {
+      "order_id": "SP-10001",
+      "marketplace": "shopee",
+      "leak_class": "commission_tier_miscalc",
+      "label": "Commission overcharged \u2014 wrong tier/promo rate applied",
+      "expected": "8.97",
+      "actual": "14.95",
+      "variance": "5.98",
+      "severity": "medium",
+      "deadline": "2026-05-05",
+      "days_until_deadline": 30,
+      "urgency": "soon",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-03-01 \u00a73.3 Mega Campaign \u2014 Electronics override 3.0% v2026-03-01 \u00a7electronics (5.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "gmv": "299.00",
+        "category": "electronics",
+        "market": "SG",
+        "campaign_id": "3.3_MEGA",
+        "settlement_date": "2026-03-06"
+      },
+      "order_date": "2026-03-03",
+      "settlement_date": "2026-03-06"
+    },
+    {
+      "order_id": "SP-10007",
+      "marketplace": "shopee",
+      "leak_class": "shipping_subsidy_miscalc",
+      "label": "Shipping fee over cap \u2014 subsidy not applied",
+      "expected": "3.50",
+      "actual": "6.00",
+      "variance": "2.50",
+      "severity": "medium",
+      "deadline": "2026-04-25",
+      "days_until_deadline": 20,
+      "urgency": "soon",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-01-01 \u00a7Electronics (Commission 5.0% vPayment 2.0%) \u00a7electronics (5.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "shipping_fee_actual": "6.00",
+        "cap": "3.50"
+      },
+      "order_date": "2026-03-08",
+      "settlement_date": "2026-03-11"
+    },
+    {
+      "order_id": "SP-10006",
+      "marketplace": "shopee",
+      "leak_class": "shipping_subsidy_miscalc",
+      "label": "Shipping fee over cap \u2014 subsidy not applied",
+      "expected": "3.50",
+      "actual": "5.80",
+      "variance": "2.30",
+      "severity": "medium",
+      "deadline": "2026-04-24",
+      "days_until_deadline": 19,
+      "urgency": "soon",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-01-01 \u00a7General (Commission 6.0%) v2026-01-01 \u00a7general (6.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "shipping_fee_actual": "3.50",
+        "cap": "3.50"
+      },
+      "order_date": "2026-03-07",
+      "settlement_date": "2026-03-10"
+    },
+    {
+      "order_id": "SP-10007",
+      "marketplace": "shopee",
+      "leak_class": "commission_tier_miscalc",
+      "label": "Commission overcharged \u2014 wrong tier/promo rate applied",
+      "expected": "26.00",
+      "actual": "31.20",
+      "variance": "5.20",
+      "severity": "medium",
+      "deadline": "2026-05-10",
+      "days_until_deadline": 35,
+      "urgency": "ok",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-01-01 \u00a7Electronics (Commission 5.0% vPayment 2.0%) \u00a7electronics (5.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "gmv": "520.00",
+        "category": "electronics",
+        "market": "SG",
+        "campaign_id": "",
+        "settlement_date": "2026-03-11"
+      },
+      "order_date": "2026-03-08",
+      "settlement_date": "2026-03-11"
+    },
+    {
+      "order_id": "SP-10005",
+      "marketplace": "lazada",
+      "leak_class": "voucher_cost_share_error",
+      "label": "Voucher cost-share overcharged \u2014 wrong seller share ratio",
+      "expected": "10.00",
+      "actual": "14.00",
+      "variance": "4.00",
+      "severity": "medium",
+      "deadline": "2026-05-08",
+      "days_until_deadline": 33,
+      "urgency": "ok",
+      "fee_rule_cited": "Lazada Fee Schedule v2026-01-01 \u00a7General (Commission 7.0%) v2026-01-01 \u00a7general (7.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "voucher_total": "20.00",
+        "expected_share": "10.00"
+      },
+      "order_date": "2026-03-06",
+      "settlement_date": "2026-03-09"
+    },
+    {
+      "order_id": "SP-10002",
+      "marketplace": "shopee",
+      "leak_class": "voucher_cost_share_error",
+      "label": "Voucher cost-share overcharged \u2014 wrong seller share ratio",
+      "expected": "5.00",
+      "actual": "8.00",
+      "variance": "3.00",
+      "severity": "medium",
+      "deadline": "2026-05-06",
+      "days_until_deadline": 31,
+      "urgency": "ok",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-03-01 \u00a73.3 Mega Campaign \u2014 Fashion override 4.0% v2026-03-01 \u00a7fashion (6.5% comm, 2.0% pay-fee)",
+      "evidence": {
+        "voucher_total": "10.00",
+        "expected_share": "5.00"
+      },
+      "order_date": "2026-03-04",
+      "settlement_date": "2026-03-07"
+    },
+    {
+      "order_id": "SP-10007",
+      "marketplace": "shopee",
+      "leak_class": "voucher_cost_share_error",
+      "label": "Voucher cost-share overcharged \u2014 wrong seller share ratio",
+      "expected": "15.00",
+      "actual": "18.00",
+      "variance": "3.00",
+      "severity": "medium",
+      "deadline": "2026-05-10",
+      "days_until_deadline": 35,
+      "urgency": "ok",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-01-01 \u00a7Electronics (Commission 5.0% vPayment 2.0%) \u00a7electronics (5.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "voucher_total": "30.00",
+        "expected_share": "15.00"
+      },
+      "order_date": "2026-03-08",
+      "settlement_date": "2026-03-11"
+    },
+    {
+      "order_id": "SP-10010",
+      "marketplace": "shopee",
+      "leak_class": "voucher_cost_share_error",
+      "label": "Voucher cost-share overcharged \u2014 wrong seller share ratio",
+      "expected": "6.00",
+      "actual": "9.00",
+      "variance": "3.00",
+      "severity": "medium",
+      "deadline": "2026-05-12",
+      "days_until_deadline": 37,
+      "urgency": "ok",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-01-01 \u00a7Electronics (Commission 5.0% vPayment 2.0%) \u00a7electronics (5.0% comm, 2.0% pay-fee)",
+      "evidence": {
+        "voucher_total": "12.00",
+        "expected_share": "6.00"
+      },
+      "order_date": "2026-03-13",
+      "settlement_date": "2026-03-13"
+    },
+    {
+      "order_id": "SP-10002",
+      "marketplace": "shopee",
+      "leak_class": "commission_tier_miscalc",
+      "label": "Commission overcharged \u2014 wrong tier/promo rate applied",
+      "expected": "3.56",
+      "actual": "5.79",
+      "variance": "2.23",
+      "severity": "medium",
+      "deadline": "2026-05-06",
+      "days_until_deadline": 31,
+      "urgency": "ok",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-03-01 \u00a73.3 Mega Campaign \u2014 Fashion override 4.0% v2026-03-01 \u00a7fashion (6.5% comm, 2.0% pay-fee)",
+      "evidence": {
+        "gmv": "89.00",
+        "category": "fashion",
+        "market": "SG",
+        "campaign_id": "3.3_MEGA",
+        "settlement_date": "2026-03-07"
+      },
+      "order_date": "2026-03-04",
+      "settlement_date": "2026-03-07"
+    },
+    {
+      "order_id": "SP-10009",
+      "marketplace": "shopee",
+      "leak_class": "commission_tier_miscalc",
+      "label": "Commission overcharged \u2014 wrong tier/promo rate applied",
+      "expected": "3.00",
+      "actual": "4.88",
+      "variance": "1.88",
+      "severity": "medium",
+      "deadline": "2026-05-11",
+      "days_until_deadline": 36,
+      "urgency": "ok",
+      "fee_rule_cited": "Shopee Fee Schedule v2026-03-01 \u00a73.3 Mega Campaign \u2014 Fashion override 4.0% v2026-03-01 \u00a7fashion (6.5% comm, 2.0% pay-fee)",
+      "evidence": {
+        "gmv": "75.00",
+        "category": "fashion",
+        "market": "SG",
+        "campaign_id": "3.3_MEGA",
+        "settlement_date": "2026-03-12"
+      },
+      "order_date": "2026-03-09",
+      "settlement_date": "2026-03-12"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "SP-10001",
+      "marketplace": "shopee",
+      "order_date": "2026-03-03",
+      "category": "electronics",
+      "market": "SG",
+      "gmv": "299.00"
+    },
+    {
+      "order_id": "SP-10002",
+      "marketplace": "shopee",
+      "order_date": "2026-03-04",
+      "category": "fashion",
+      "market": "SG",
+      "gmv": "89.00"
+    },
+    {
+      "order_id": "SP-10003",
+      "marketplace": "shopee",
+      "order_date": "2026-02-15",
+      "category": "electronics",
+      "market": "SG",
+      "gmv": "450.00"
+    },
+    {
+      "order_id": "SP-10004",
+      "marketplace": "shopee",
+      "order_date": "2026-03-08",
+      "category": "health_beauty",
+      "market": "SG",
+      "gmv": "65.00"
+    },
+    {
+      "order_id": "SP-10005",
+      "marketplace": "lazada",
+      "order_date": "2026-03-06",
+      "category": "general",
+      "market": "SG",
+      "gmv": "199.00"
+    },
+    {
+      "order_id": "SP-10006",
+      "marketplace": "shopee",
+      "order_date": "2026-03-07",
+      "category": "general",
+      "market": "SG",
+      "gmv": "120.00"
+    },
+    {
+      "order_id": "SP-10007",
+      "marketplace": "shopee",
+      "order_date": "2026-03-08",
+      "category": "electronics",
+      "market": "SG",
+      "gmv": "520.00"
+    },
+    {
+      "order_id": "SP-10008",
+      "marketplace": "lazada",
+      "order_date": "2026-02-28",
+      "category": "electronics",
+      "market": "SG",
+      "gmv": "380.00"
+    },
+    {
+      "order_id": "SP-10009",
+      "marketplace": "shopee",
+      "order_date": "2026-03-09",
+      "category": "fashion",
+      "market": "SG",
+      "gmv": "75.00"
+    },
+    {
+      "order_id": "SP-10010",
+      "marketplace": "shopee",
+      "order_date": "2026-03-13",
+      "category": "electronics",
+      "market": "SG",
+      "gmv": "310.00"
+    },
+    {
+      "order_id": "SP-10011",
+      "marketplace": "shopee",
+      "order_date": "2026-01-10",
+      "category": "electronics",
+      "market": "SG",
+      "gmv": "268.00"
+    }
+  ]
+}
